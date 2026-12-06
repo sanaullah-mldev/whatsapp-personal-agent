@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python virtual environment & cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local runtime logs & temporary data
+*.log
+data/
